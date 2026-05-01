@@ -1,12 +1,15 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.mapper;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.mapper;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+
+import org.junit.jupiter.api.Test;
 
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.PedidoProdutoBO;
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.PedidoProdutoEntity;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.ProdutoEntity;
-import org.junit.jupiter.api.Test;
-
-import static org.junit.jupiter.api.Assertions.*;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.PedidoProdutoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.ProdutoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.mapper.PedidoItemMapper;
 
 class PedidoItemMapperTest {
 

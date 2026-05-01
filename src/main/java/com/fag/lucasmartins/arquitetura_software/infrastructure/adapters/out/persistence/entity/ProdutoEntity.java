@@ -1,6 +1,10 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity;
 
-import javax.persistence.*;
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.Table;
 
 @Entity
 @Table(name = "tb_produto")

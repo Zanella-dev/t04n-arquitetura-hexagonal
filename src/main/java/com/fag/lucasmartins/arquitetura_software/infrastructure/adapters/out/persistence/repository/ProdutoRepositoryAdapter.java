@@ -1,11 +1,12 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.repository;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.repository;
 
 import com.fag.lucasmartins.arquitetura_software.application.ports.out.persistence.ProdutoRepositoryPort;
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.ProdutoEntity;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.exceptions.RepositorioException;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.jpa.ProdutoJpaRepository;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.mapper.ProdutoMapper;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.ProdutoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.exceptions.RepositorioException;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.mapper.ProdutoMapper;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.jpa.ProdutoJpaRepository;
+
 import org.springframework.stereotype.Repository;
 
 import java.util.List;

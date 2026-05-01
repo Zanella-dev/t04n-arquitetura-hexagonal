@@ -1,4 +1,4 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.exceptions;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.exceptions;
 
 public class RepositorioException extends RuntimeException {
 

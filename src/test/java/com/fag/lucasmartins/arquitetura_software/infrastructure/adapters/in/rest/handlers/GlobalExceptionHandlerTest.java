@@ -1,12 +1,13 @@
 package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.rest.handlers;
 
-import com.fag.lucasmartins.arquitetura_software.core.domain.exceptions.DomainException;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.rest.dto.ErrorDTO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.exceptions.RepositorioException;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 import org.springframework.http.ResponseEntity;
 
-import static org.junit.jupiter.api.Assertions.*;
+import com.fag.lucasmartins.arquitetura_software.core.domain.exceptions.DomainException;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.in.rest.dto.ErrorDTO;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.exceptions.RepositorioException;
 
 class GlobalExceptionHandlerTest {
 

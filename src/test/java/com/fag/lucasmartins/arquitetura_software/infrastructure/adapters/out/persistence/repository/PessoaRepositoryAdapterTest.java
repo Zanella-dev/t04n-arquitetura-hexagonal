@@ -1,9 +1,11 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.repository;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.repository;
 
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.PessoaBO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.PessoaEntity;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.exceptions.RepositorioException;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.jpa.PessoaJpaRepository;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.PessoaEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.exceptions.RepositorioException;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.jpa.PessoaJpaRepository;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.repository.PessoaRepositoryAdapter;
+
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 

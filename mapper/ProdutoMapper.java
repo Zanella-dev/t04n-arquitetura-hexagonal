@@ -1,7 +1,7 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.mapper;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.mapper;
 
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.ProdutoBO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.ProdutoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.ProdutoEntity;
 
 public class ProdutoMapper {
 

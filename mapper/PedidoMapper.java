@@ -1,11 +1,11 @@
-package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.mapper;
+package com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.mapper;
 
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.PedidoBO;
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.PedidoProdutoBO;
 import com.fag.lucasmartins.arquitetura_software.core.domain.bo.PessoaBO;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.PedidoEntity;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.PedidoProdutoEntity;
-import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.h2.entity.PessoaEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.PedidoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.PedidoProdutoEntity;
+import com.fag.lucasmartins.arquitetura_software.infrastructure.adapters.out.persistence.entity.PessoaEntity;
 
 import java.util.ArrayList;
 import java.util.List;
